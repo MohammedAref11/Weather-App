@@ -10,8 +10,40 @@
     <link rel="preload" href="/assets/fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="src/styles/style.css">
   </head>
-  <body class="font-dmsans-normal bg-neutral-900">
+  <body class="font-dmsans-normal bg-neutral-900 text-neutral-0 max-w-300 m-auto">
+    <header class="flex justify-between m-auto py-8 px-4">
+      <img src="./assets/images/logo.svg" alt="Weather Now logo">
+      <button class="flex items-center gap-2 rounded-lg px-4 hover:cursor-pointer bg-neutral-800">
+        <img src="./assets/images/icons/icon-units.svg" alt="">
+        Units
+        <img src="./assets/images/icons/icon-dropdown.svg" alt="">
+      </button>
+    </header>
+    <main class="max-w-300 m-auto px-4">
+
+      <div class="py-6 md:py-8 px-4 flex flex-col gap-8">
+          <h1 class="font-grotesque-bold text-5xl text-center">How's the sky looking today?</h1>
+          <div class="flex gap-4 justify-center">
+            <div class="bg-neutral-800 flex items-center rounded-lg pl-4 flex-1 max-w-130">
+              <img src="./assets/images/icons/icon-search.svg" alt="">
+              <input type="text" placeholder="Search for a place..." name="" id="search-input" autocomplete="off" 
+              class="bg-neutral-800 w-full py-3 px-4 rounded-lg focus:outline-none">
+            </div>
+            <button class="bg-blue-500 hover:cursor-pointer px-6 rounded-lg hover:bg-blue-700">
+              Search
+            </button>
+          </div>
+      </div>
+
+            
+
+    </main>
+
+
+
+
+
+
     <script src="src/scripts/main.js" type="module"></script>
-    
   </body>
 </html>

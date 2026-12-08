@@ -1,12 +1,12 @@
 import rain from "@meteocons/svg-static/fill/rain.svg"; 
 
-function iconAttr(icon, alt) { 
+function icon(icon, alt, w, h) { 
     let img = document.createElement('img'); 
     img.src = icon; 
-    img.width = 100; 
-    img.height = 100; 
-    img.alt = alt; 
+    img.width = w; 
+    img.height = h; 
+    img.alt = alt;
     return img
 }
 
-document.body.appendChild(iconAttr(rain, "expect rain"))
+
