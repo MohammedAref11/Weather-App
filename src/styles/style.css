@@ -25,8 +25,6 @@
     font-style: normal;
 }
 
-
-
 @theme {
      /*fonts */
     --font-dmsans-normal: "dm-sans-regular"; 
@@ -46,6 +44,8 @@
     
     --color-blue-500: hsl(233, 67%, 56%);
     --color-blue-700: hsl(248, 70%, 36%);
+}
 
-
+button:hover { 
+    cursor: pointer;
 }
