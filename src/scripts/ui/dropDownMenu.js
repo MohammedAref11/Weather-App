@@ -3,4 +3,3 @@ function log(n) {
 }
 
 module.exports = log;
-
