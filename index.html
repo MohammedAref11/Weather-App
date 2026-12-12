@@ -12,7 +12,9 @@
   </head>
   <body class="font-dmsans-normal bg-neutral-900 text-neutral-0 max-w-300 m-auto">
     <header class="flex justify-between m-auto py-8 px-4">
-      <img src="./assets/images/logo.svg" class="w-40 sm:w-auto" alt="Weather Now logo">
+      <a href="index.html">
+          <img src="./assets/images/logo.svg" class="w-40 sm:w-auto" alt="Weather Now logo">
+      </a>
       <div class="flex flex-col items-end"> 
         <button id="unitsBtn" class="flex items-center gap-2 rounded-lg py-2 px-4 bg-neutral-800 hover:bg-neutral-700">
           <img src="./assets/images/icons/icon-units.svg" alt="">
@@ -68,7 +70,7 @@
           </div>
       </div>
 
-      <div> 
+      <div class=""> 
         <div class="max-w-200 flex md:py-20 py-15 rounded-[20px] px-3 bg-[url(/assets/images/bg-today-large.svg)] bg-cover bg-no-repeat">
           <div class="flex max-md:flex-col gap-4 max-md:text-center justify-between items-center w-full px-4">
             <div class="space-y-1">
@@ -81,13 +83,28 @@
             </div>
           </div>
         </div>
-        
+            <div class="py-3.5 flex gap-4">
+              <div class="flex flex-col gap-2 pl-6 pr-15 py-6 rounded-lg bg-neutral-800 w-fit border border-neutral-700">
+                <span class="inline-block text-neutral-200 text-xl">Feels Like</span>
+                <span class="inline-block text-3xl">18&deg;</span>
+              </div>
+              <div class="flex flex-col gap-2 pl-6 pr-15 py-6 rounded-lg bg-neutral-800 w-fit border border-neutral-700">
+                <span class="inline-block text-neutral-200 text-xl">Humidity</span>
+                <span class="inline-block text-3xl">46 &percnt;</span>
+              </div>
+              <div class="flex flex-col gap-2 pl-6 pr-15 py-6 rounded-lg bg-neutral-800 w-fit border border-neutral-700">
+                <span class="inline-block text-neutral-200 text-xl">Wind</span>
+                <span class="inline-block text-3xl">14 km/h</span>
+              </div>
+              <div class="flex flex-col gap-2 pl-6 pr-15 py-6 rounded-lg bg-neutral-800 w-fit border border-neutral-700">
+                <span class="inline-block text-neutral-200 text-xl">Percipitation</span>
+                <span class="inline-block text-3xl">0 mm</span>
+              </div>
+            </div>
+
+            <aside></aside>
       </div>
     </main>
-
-
-
-
 
 
     <script src="src/scripts/main.js" type="module"></script>
